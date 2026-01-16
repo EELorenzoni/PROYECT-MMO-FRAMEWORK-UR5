@@ -1,0 +1,14 @@
+# Unreal Engine Folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+Script/
+
+# IDE Files
+.vscode/
+.idea/
+*.sln
+*.suo
+*.xcodeproj
